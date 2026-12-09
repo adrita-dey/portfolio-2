@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Adrita Dey — UX design, product thinking and architecture portfolio">
+<title>Adrita Dey — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="home" id="home">
+<header class="top">
+  <a class="brand" href="#">AD.</a>
+  <nav><a href="#work">WORK</a><a href="#contact">CONTACT</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-kicker">UX DESIGN · PRODUCT · ARCHITECTURE</div>
+  <h1 class="dark-grey">I research.<br>I design.<br>I prototype.</h1>
+  <div class="hero-bottom">
+    <div>
+      <p class="support dark-grey">Looking for an internship where I can do all three.</p>
+      <div class="descriptor">Designer + Architect</div>
+    </div>
+  </div>
+  <div class="hero-orb" aria-hidden="true"></div>
+  <div class="hero-orbit" aria-hidden="true"></div>
+  <div class="hero-spark" aria-hidden="true">✳</div>
+  <div class="hero-scribble" aria-hidden="true"></div>
+</section>
+<section id="work" class="work">
+  <div class="section-head">
+    <div><small>SELECTED WORK / 01—07</small><h2 class="dark-grey">The thinking behind<br>the pixels.</h2></div>
+    <p>Research, experiments and design explorations.</p>
+  </div>
+  <div id="cards" class="cards"></div>
+</section>
+<section id="contact" class="contact">
+  <small>LET’S TALK</small>
+  <h2 class="dark-grey">Have a problem worth<br>obsessing over? Let’s talk.</h2>
+  <a href="mailto:adey18@umd.edu">adey18@umd.edu ↗</a>
+</section>
+</main>
+<footer><span>AD. · DESIGNER + ARCHITECT</span><span>© ADRITA DEY</span></footer>
+</div>
+<div id="modal" class="modal" aria-hidden="true">
+  <button class="close" aria-label="Close project">×</button>
+  <div class="modal-inner"></div>
+</div>
+<script src="data.js"></script>
+<script src="data/project-content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
